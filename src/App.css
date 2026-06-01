@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --cream: #f5f3ee;
+  --dark: #111111;
+  --gray: #666666;
+  --green: #cfe7d2;
+  --yellow: #f3e6a0;
+  --border: #e0ddd7;
+}
+
+body {
+  background: var(--cream);
+  color: var(--dark);
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* SECTION SPACING */
+
+section {
+  width: 100%;
+}
+
+/* HEADINGS */
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 400;
+}
+
+/* BUTTONS */
+
+button,
+a {
+  transition: all 0.3s ease;
+}
+
+button:hover,
+a:hover {
+  transform: translateY(-4px);
+}
+
+button {
+  cursor: pointer;
+}
+
+/* IMAGES */
+
+img {
+  transition: all 0.4s ease;
+}
+
+img:hover {
+  transform: scale(1.03);
+}
+
+/* AVATAR FLOAT ANIMATION */
+
+.avatar {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* SERVICE HOVER */
+
+.service-item {
+  transition: all 0.3s ease;
+}
+
+.service-item:hover {
+  transform: translateX(10px);
+}
+
+/* NEWSLETTER BUTTON */
+
+.newsletter-btn {
+  transition: all 0.3s ease;
+}
+
+.newsletter-btn:hover {
+  transform: translateY(-4px);
+}
+
+/* FOOTER LINKS */
+
+footer li {
+  transition: all 0.3s ease;
+}
+
+footer li:hover {
+  color: #000;
+  transform: translateX(4px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 4rem !important;
+  }
+
+  h2 {
+    font-size: 3rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 3rem !important;
+    line-height: 1.1;
+  }
+
+  h2 {
+    font-size: 2.2rem !important;
+    line-height: 1.2;
+  }
+
+  section {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2.3rem !important;
+  }
+
+  h2 {
+    font-size: 1.8rem !important;
+  }
+
+  p {
+    font-size: 14px !important;
+  }
+}
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
